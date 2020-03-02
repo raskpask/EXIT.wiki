@@ -19,7 +19,7 @@ This is a document containing all available API calls on the EXIT server. The EX
 * Delete: Deletes the expertise of the user. Returns status code. Expects: username or user id.
 
 ## /api/budgetYear
-* Get: Returns a budget year. Returns JSON with data. Expects: year ( or empty to show all budget years).
+* Get: Returns a budget year. Returns JSON with data. Expects: year (empty to show all budget years).
 * Post: Adds a new budget year to the DB. Returns Status code. Expects: JSON object of a project(see docs for specifics).
 * Put: Update a existing budget year. Returns Status code. Expects: JSON object of a project(see docs for specifics).
 * Delete: Delete a budget year. Returns Status code. Expects: year.
