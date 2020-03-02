@@ -6,7 +6,7 @@ This is a document containing all available API calls on the EXIT server. The EX
 * Put: Updates the provided user. Returns: status code. Expects: data to be update
 * Delete: Removes a user. Returns: status code. Expects: username or user id. 
 
-## /api/project_information
+## /api/project
 * Get: Returns information about a project. Returns: Project information in a JSON. Expects: Project ID. 
 * Post: Adds a project to the database. Returns: Status code. Expects: 
 * Put: Updates a project. Returns: Status code. Expects: Project ID and the data that is to be updated in a JSON.
