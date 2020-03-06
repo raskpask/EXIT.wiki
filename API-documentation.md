@@ -8,7 +8,7 @@ This is a document containing all available API calls on the EXIT server. The EX
 
 ## /api/workYear
 * Get: Returns the work year for a user. Returns: JSON with data. Expects: username or user id and year.
-* Put: Updates the work year for a user. Returns: Status code. Expects: username/user id, year, work_hours, available_hours.
+* Put: Updates the work year for a user. Returns: Status code. Expects: username/user id, year, work_hours_examiner, work_hours_supervisor,available_hours_examiner,available_hours_supervisor.
 
 ## /api/availableExaminers
 * Get: Returns available examiners. Returns: JSON with data. Expects: year
@@ -30,3 +30,5 @@ This is a document containing all available API calls on the EXIT server. The EX
 * Post: Adds a new budget year to the DB. Returns Status code. Expects: JSON object of a project(see docs for specifics).
 * Put: Update a existing budget year. Returns Status code. Expects: JSON object of a project(see docs for specifics).
 * Delete: Delete a budget year. Returns Status code. Expects: year.
+
+Example requests can be found in the testing section.
