@@ -14,7 +14,7 @@ This is a document containing all available API calls on the EXIT server. The EX
 * Get: Returns available examiners. Returns: JSON with data (see docs for specifics).. Expects: year
  
 ## /api/project
-* Get: Returns information about a project. Returns: Project information in a JSON (see docs for specifics).. Expects: project_ID. 
+* Get: Returns information about a project. Returns: Project information in a JSON (see docs for specifics). Expects: examinerID and year.
 * Post: Adds a project to the database. Returns: Status code. Expects: JSON object of a project(see docs for specifics).
 * Put: Updates a project. Returns: Status code. Expects: Project ID and the data that is to be updated in a JSON (see docs for specifics)..
 * Delete: Deletes a project from the database. Returns: Status code. Expects: project_ID
