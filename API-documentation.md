@@ -11,7 +11,10 @@ This is a document containing all available API calls on the EXIT server. The EX
 * Put: Updates the work year for a user. Returns: Status code. Expects: user id, year, work_hours_examiner, work_hours_supervisor,available_hours_examiner,available_hours_supervisor.
 
 ## /api/availableExaminers
-* Get: Returns available examiners. Returns: JSON with data (see docs for specifics).. Expects: year
+* Get: Returns available examiners. Returns: JSON with data (see docs for specifics). Expects: year.
+
+## /api/availableSupervisors
+* Get: Returns available examiners. Returns: JSON with data (see docs for specifics). Expects: year.
  
 ## /api/project
 * Get: Returns information about a project. Returns: Project information in a JSON (see docs for specifics). Expects: examinerID and year.
