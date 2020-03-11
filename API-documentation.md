@@ -1,7 +1,7 @@
 This is a document containing all available API calls on the EXIT server. The EXIT server uses a REST API. The API can only be used by users that are logged in and have sufficient privilege to alter data.  
 
 ## /api/user
-* Get: Returns the information about a user. Returns: JSON with user data (see docs for specifics).. Expects:  user id.
+* Get: Returns the information about a user. Returns: JSON with user data (see docs for specifics).. Expects:  user id and user type.
 * Post: Creates a new user in the database. Returns: Status code. Expects: Information about the user. The mandatory data is: user_type_id, and email. Data that should also be provided: firstName, lastName, username,  phoneNumber.
 * Put: Updates the provided user. Returns: status code. Expects: data to be updated, in accordance with the data above. 
 * Delete: Removes a user. Returns: status code. Expects:  user id. 
