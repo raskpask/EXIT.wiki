@@ -37,4 +37,8 @@ This is a document containing all available API calls on the EXIT server. The EX
 * Put: Update a existing budget year. Returns Status code. Expects: JSON object of a project(see docs for specifics).
 * Delete: Delete a budget year. Returns Status code. Expects: year.
 
+## /api/notes
+
+* Put: Update the notes of a project. Returns Status code. Expects: project_id, message
+
 Example requests can be found in the testing section.
