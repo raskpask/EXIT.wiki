@@ -1,1 +1,1 @@
-![Database schema](https://github.com/raskpask/EXIT/blob/master/doc/diagrams/Database%20UML.png)
+![Database schema](https://github.com/raskpask/EXIT/blob/master/doc/diagrams/Database%20UML.jpg)
