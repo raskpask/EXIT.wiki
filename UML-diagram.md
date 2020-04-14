@@ -1,1 +1,1 @@
-![UML Diagram](https://github.com/raskpask/EXIT/blob/master/doc/diagrams/UML%20DIAGRAM.png)
+![UML Diagram](https://github.com/raskpask/EXIT/blob/master/doc/diagrams/UML%2DIAGRAM.png)
