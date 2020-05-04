@@ -43,6 +43,6 @@ This is a document containing all available API calls on the EXIT server. The EX
 
 ## /api/projectNotes
 
-* Put: Update the status of a project. Returns Status code. Expects: projectID, userID, projectStatus, 
+* Put: Update the status of a project. Returns Status code. Expects: projectID, projectStatus, 
 
 Example requests can be found in the testing section.
